@@ -19,3 +19,29 @@ function getRectangleString(width, height) {
 square = getRectangleString(8, 8);
 
 console.log(square);
+
+function drawACross(n) {
+  let result = "";
+
+  if (n < 3) {
+    result = "Not possible to draw cross for grids less than 3x3!";
+  } else if (n % 2 === 0) {
+    result = "Centered cross not possible!";
+  } else {
+    for (i = 1; i <= n; i++) {
+      let row = "";
+      for (j = 1; j <= n; j++) {
+        row += i === j || i + j === n + 1 ? "x" : " ";
+      }
+      if (i === n) {
+        result += row;
+      } else {
+        result += row + "\n";
+      }
+    }
+  }
+  return result;
+}
+
+const cross = drawACross(7);
+console.log(cross);
