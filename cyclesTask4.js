@@ -13,6 +13,12 @@ while (userValue !== randValue) {
   console.log(help ? "Гаряче" : "Холодно");
 
   userValue = Number(prompt("Введіть інше значення"));
-}
+  if (userValue === randValue) {
+    alert("Вітаю, ви вгадали значення");
+  }
 
-alert("Вітаю, ви вгадали значення");
+  if (userValue === 0) {
+    alert("Гру скасовано");
+    break;
+  }
+}
