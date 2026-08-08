@@ -28,7 +28,7 @@ function drawACross(n) {
   } else if (n % 2 === 0) {
     result = "Centered cross not possible!";
   } else {
-    for (i = 1; i <= n; i++) {
+    for (let i = 1; i <= n; i++) {
       let row = "";
       for (j = 1; j <= n; j++) {
         row += i === j || i + j === n + 1 ? "x" : " ";
